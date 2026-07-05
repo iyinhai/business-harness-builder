@@ -1,0 +1,4 @@
+interface:
+  display_name: "Business Harness Builder"
+  short_description: "Turn business projects into AI-ready workspaces."
+  default_prompt: "Use $business-harness-builder to turn this business project into an AI-ready harness with start instructions, a master prompt, source of truth, evidence log, decision log, stage gates, task board, review loop, and handoff note."
