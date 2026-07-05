@@ -8,7 +8,7 @@
 
 ```bash
 cd /Users/xiangjixiansheng/Downloads/codex/business-harness-builder
-git remote add origin https://github.com/YOUR_NAME/business-harness-builder.git
+git remote add origin https://github.com/iyinhai/business-harness-builder.git
 git push -u origin main
 ```
 

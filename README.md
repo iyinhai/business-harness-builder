@@ -47,14 +47,14 @@ Codex:
 
 ```bash
 mkdir -p ~/.codex/skills
-git clone https://github.com/YOUR_NAME/business-harness-builder.git ~/.codex/skills/business-harness-builder
+git clone https://github.com/iyinhai/business-harness-builder.git ~/.codex/skills/business-harness-builder
 ```
 
 Claude Code:
 
 ```bash
 mkdir -p ~/.claude/skills
-git clone https://github.com/YOUR_NAME/business-harness-builder.git ~/.claude/skills/business-harness-builder
+git clone https://github.com/iyinhai/business-harness-builder.git ~/.claude/skills/business-harness-builder
 ```
 
 Local development:
